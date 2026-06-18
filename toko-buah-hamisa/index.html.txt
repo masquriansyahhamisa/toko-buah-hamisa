@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Toko Buah Hamisa | Buah Segar & Parcel Buah Palembang</title>
+
+<meta name="description" content="Toko Buah Hamisa menyediakan buah segar lokal dan impor, parcel buah premium, hampers buah, dan layanan antar di Palembang.">
+
+<meta name="keywords" content="toko buah palembang, parcel buah palembang, buah segar palembang, buah impor palembang">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8fafc;
+color:#333;
+}
+
+header{
+background:#14532d;
+color:white;
+padding:15px 5%;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 3px 10px rgba(0,0,0,.2);
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#facc15;
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:500;
+}
+
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+url('foto/toko.jpg');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:22px;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 30px;
+background:#22c55e;
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:600;
+}
+
+.section{
+padding:80px 8%;
+}
+
+.title{
+text-align:center;
+font-size:38px;
+margin-bottom:50px;
+color:#14532d;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.card h3{
+color:#16a34a;
+margin-bottom:10px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:280px;
+object-fit:cover;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+th{
+background:#16a34a;
+color:white;
+padding:15px;
+}
+
+td{
+padding:15px;
+border-bottom:1px solid #eee;
+}
+
+.about{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+line-height:1.8;
+}
+
+.testimoni{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.review{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.contact{
+background:#14532d;
+color:white;
+padding:70px 20px;
+text-align:center;
+}
+
+.contact h2{
+margin-bottom:20px;
+}
+
+.contact p{
+margin:10px 0;
+}
+
+footer{
+background:#052e16;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+width:65px;
+height:65px;
+border-radius:50%;
+background:#25D366;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:30px;
+text-decoration:none;
+color:white;
+box-shadow:0 5px 20px rgba(0,0,0,.3);
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:36px;
+}
+
+.hero-content p{
+font-size:18px;
+}
+
+.menu{
+display:none;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">🍎 TOKO BUAH HAMISA</div>
+
+<div class="menu">
+<a href="#home">Home</a>
+<a href="#produk">Produk</a>
+<a href="#galeri">Galeri</a>
+<a href="#harga">Harga</a>
+<a href="#lokasi">Lokasi</a>
+</div>
+
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>Buah Segar & Parcel Buah Premium</h1>
+
+<p>Buah Lokal • Buah Impor • Parcel Buah • Layanan Antar</p>
+
+<a class="btn"
+href="https://wa.me/6285279636028">
+Pesan Sekarang
+</a>
+
+</div>
+
+</section>
+
+<section class="section" id="produk">
+
+<h2 class="title">Layanan Kami</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>🍎 Buah Segar Harian</h3>
+<p>Buah pilihan berkualitas dan segar setiap hari.</p>
+</div>
+
+<div class="card">
+<h3>🎁 Parcel Buah Premium</h3>
+<p>Cocok untuk hadiah, kunjungan dan acara spesial.</p>
+</div>
+
+<div class="card">
+<h3>🚚 Antar Pesanan</h3>
+<p>Siap kirim area Palembang dan sekitarnya.</p>
+</div>
+
+<div class="card">
+<h3>🍇 Buah Impor</h3>
+<p>Apel, Anggur, Pir, Jeruk Premium dan lainnya.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="galeri">
+
+<h2 class="title">Galeri Toko</h2>
+
+<div class="gallery">
+
+<img src="foto/1.jpg">
+<img src="foto/2.jpg">
+<img src="foto/3.jpg">
+<img src="foto/4.jpg">
+<img src="foto/5.jpg">
+<img src="foto/6.jpg">
+<img src="foto/7.jpg">
+<img src="foto/8.jpg">
+
+</div>
+
+</section>
+
+<section class="section" id="harga">
+
+<h2 class="title">Daftar Harga</h2>
+
+<table>
+
+<tr>
+<th>Produk</th>
+<th>Harga</th>
+</tr>
+
+<tr>
+<td>Apel Fuji</td>
+<td>Hubungi Kami</td>
+</tr>
+
+<tr>
+<td>Jeruk Medan</td>
+<td>Hubungi Kami</td>
+</tr>
+
+<tr>
+<td>Pir Premium</td>
+<td>Hubungi Kami</td>
+</tr>
+
+<tr>
+<td>Anggur Import</td>
+<td>Hubungi Kami</td>
+</tr>
+
+<tr>
+<td>Parcel Buah</td>
+<td>Mulai Rp75.000</td>
+</tr>
+
+</table>
+
+</section>
+
+<section class="section">
+
+<h2 class="title">Tentang Kami</h2>
+
+<div class="about">
+
+Toko Buah Hamisa menyediakan buah lokal dan impor berkualitas
+serta parcel buah premium untuk hadiah, kunjungan pasien,
+ulang tahun, acara keluarga, dan kebutuhan kantor.
+
+Kami berkomitmen menyediakan buah segar dengan pelayanan terbaik
+untuk pelanggan di Palembang.
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="title">Testimoni Pelanggan</h2>
+
+<div class="testimoni">
+
+<div class="review">
+⭐⭐⭐⭐⭐
+<br><br>
+Parcel buah sangat cantik dan buahnya segar.
+</div>
+
+<div class="review">
+⭐⭐⭐⭐⭐
+<br><br>
+Pelayanan cepat dan pengiriman tepat waktu.
+</div>
+
+<div class="review">
+⭐⭐⭐⭐⭐
+<br><br>
+Harga terjangkau dan kualitas buah bagus.
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="lokasi">
+
+<h2 class="title">Lokasi Kami</h2>
+
+<iframe
+src="https://maps.google.com/maps?q=-2.955750,104.725583&z=17&output=embed"
+width="100%"
+height="450"
+style="border:0;border-radius:20px;"
+loading="lazy">
+</iframe>
+
+</section>
+
+<section class="contact">
+
+<h2>Hubungi Kami</h2>
+
+<p>📍 Jl. Mandi Api 1 No. 1807, Srijaya, Alang Alang Lebar, Palembang</p>
+
+<p>📱 0852-7963-6028</p>
+
+<p>🕗 Buka Setiap Hari</p>
+
+<br>
+
+<a class="btn"
+href="https://wa.me/6285279636028">
+Chat WhatsApp
+</a>
+
+</section>
+
+<footer>
+
+© 2026 Toko Buah Hamisa | Buah Segar Palembang
+
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/6285279636028">
+💬
+</a>
+
+</body>
+</html>
